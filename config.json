@@ -1,0 +1,14 @@
+{
+  "anthropic_api_key": "",
+  "companies": [],
+  "hours_back": 24,
+  "max_articles": 10,
+  "schedule_enabled": true,
+  "schedule_interval_hours": 24,
+  "email_enabled": false,
+  "email_smtp": "smtp.gmail.com",
+  "email_port": 587,
+  "email_user": "",
+  "email_password": "",
+  "email_to": ""
+}

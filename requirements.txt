@@ -1,0 +1,5 @@
+flask>=3.0
+apscheduler>=3.10
+anthropic>=0.25
+requests>=2.31
+openpyxl>=3.1
